@@ -29,11 +29,9 @@ gTorrent uses astyle to format our code. You can find more about it [here](http:
 Install astyle, and then run scripts/format.sh at the root of the repo, so that someone else doesn't have to fix your retarded indents
 
 ##### Coding style
-We are using Allman/ANSI
-- Blocks have their own opening braces.
-- Avoid stupid fucking c++ shitty metaprogramming templates whenever possible.
+No need to worry about this as scripts/format.sh will format your code for you. We are using Allman/ANSI (Blocks have their own opening braces).
 
-Just use scripts/format.sh
+Avoid stupid fucking c++ shitty meta programming templates whenever possible.
 
 ### Documentation
 libtorrent-rasterbar:
