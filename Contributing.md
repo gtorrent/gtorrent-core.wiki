@@ -13,7 +13,12 @@
  3. Make a pull request, and wait for confirmation from other devs. (at least 2)?
  4. label it "PR: Ready"
 
-**Version releases** (Collaborators)
+### Collaborators:
+
+Merge a PR into master only after the dev has tested it, consider it stable, and has merged master into his branch (the merge button should be green and you shouldn't need to resolve conflicts).
+
+**Version releases**
+
 - use `git tag`
 - update `CHANGELOG`
 - update `CMakeLists.txt`
