@@ -1,4 +1,3 @@
-
 ### How to contribute
 #### Making changes
 **As a non collaborator**
@@ -31,12 +30,13 @@ gTorrent uses astyle to format our code. You can find more about it [here](http:
 Install astyle, and then run scripts/format.sh at the root of the repo, so that someone else doesn't have to fix your retarded indents
 
 ##### Coding style
-We are using our own, loosely based of kernel style. If something's not specified here, either follow what others have done or use your better judgement
-- If/else statements get their opening braces (Don't ask why, I hate this one too.)
-- Functions get their own opening braces.
-- Avoid stupid fucking sepples shitty meta programming templates whenever possible.
+We are using Allman/ANSI
+- Blocks have their own opening braces.
+- Avoid stupid fucking c++ shitty meta programming templates whenever possible.
 
-### References to docmentations
-Links to the documentation of each library.
-- [gtkmm](https://developer.gnome.org/gtkmm/3.12/)
-- libtorrent-rasterbar: [Here](http://libtorrent.org/reference.html) and [here](http://libtorrent.org/manual.html).
+Just use scripts/format.sh
+
+### Documentation
+libtorrent-rasterbar:
+- [reference](http://libtorrent.org/reference.html) (comprehensive)
+- [manual](http://libtorrent.org/manual.html) (more dev-friendly)
