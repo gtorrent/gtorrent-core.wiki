@@ -13,16 +13,6 @@
  3. Make a pull request, and wait for confirmation from other devs. (at least 2)?
  4. label it "PR: Ready"
 
-### Collaborators:
-
-Merge a PR into master only after the dev has tested it, consider it stable, and has merged master into his branch (the merge button should be green and you shouldn't need to resolve conflicts).
-
-**Version releases**
-
-- use `git tag`
-- update `CHANGELOG`
-- update `CMakeLists.txt`
-
 #### Standards
 ##### Indentation
 We are using tabs for indentations. Don't like it? I don't either, but it's our *standard* so please fucking follow it.
@@ -42,3 +32,16 @@ Avoid stupid fucking c++ shitty meta programming templates whenever possible.
 libtorrent-rasterbar:
 - [reference](http://libtorrent.org/reference.html) (comprehensive)
 - [manual](http://libtorrent.org/manual.html) (more dev-friendly)
+
+### Collaborators:
+
+Merge a PR into master only after the dev has tested it, consider it stable, and has merged master into his branch (the merge button should be green and you shouldn't need to resolve conflicts).
+
+**Version releases**
+
+- use `git tag`
+- update `CHANGELOG`
+- update `CMakeLists.txt`
+
+**contributing**
+scroll up
