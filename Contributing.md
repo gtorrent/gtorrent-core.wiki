@@ -13,12 +13,10 @@
  3. Make a pull request, and wait for confirmation from other devs. (at least 2)?
  4. label it "PR: Ready"
 
-When someone decides we have enough PRs and is **willing** to go through the fucking merge hell:
- 1. Make a **new** branch on your local machines.
- 2. Pull each pr **one by one** into your new branch.
- 3. Merge and commit as necessary.
- 4. Record each change into the file `changelog`
- 5. Update the version in `cmakelists.txt`
+**Version releases** (Collaborators)
+- use `git tag`
+- update `CHANGELOG`
+- update `CMakeLists.txt`
 
 #### Standards
 ##### Indentation
