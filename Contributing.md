@@ -5,12 +5,13 @@
  2. Make a **new** branch
  3. Make your changes
  4. Make a pull request
+ 5. Continue to merge master into your branch while your PR waits. You know your code and are thus best suited to fix any merge conflicts that may arise. Then, collaborators can merge cleanly and we'll all be happy.
 
 **As a collaborator**
  1. Make a **new branch** on this repository
  2. Make your changes
- 3. Make a pull request, and **leave it alone**.
- 4. (optional) label it "PR: Merging" or "PR: Ready"
+ 3. Make a pull request, and wait for confirmation from other devs. (at least 2)?
+ 4. label it "PR: Ready"
 
 When someone decides we have enough PRs and is **willing** to go through the fucking merge hell:
  1. Make a **new** branch on your local machines.
@@ -32,7 +33,7 @@ Install astyle, and then run scripts/format.sh at the root of the repo, so that 
 ##### Coding style
 We are using Allman/ANSI
 - Blocks have their own opening braces.
-- Avoid stupid fucking c++ shitty meta programming templates whenever possible.
+- Avoid stupid fucking c++ shitty metaprogramming templates whenever possible.
 
 Just use scripts/format.sh
 
