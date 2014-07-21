@@ -10,7 +10,7 @@
 **As a collaborator**
  1. Make a **new branch** on this repository
  2. Make your changes
- 3. Make a pull request, and wait for confirmation from other devs. (at least 2)?
+ 3. Make a pull request, and wait for confirmation at least one other dev.
  4. label it "PR: Ready"
 
 #### Standards
@@ -35,7 +35,7 @@ libtorrent-rasterbar:
 
 ### Collaborators:
 
-Merge a PR into master only after the dev has tested it, consider it stable, and has merged master into his branch (the merge button should be green and you shouldn't need to resolve conflicts).
+Merge a PR into master only after the dev has tested it, consider it stable, and has merged master into his branch (the merge button should be green and you shouldn't need to resolve conflicts). Pull requests should be approved by at least one other dev (even if submitter is a dev) before merging.
 
 **Version releases**
 
