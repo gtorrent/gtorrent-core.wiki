@@ -28,6 +28,10 @@ No need to worry about this as scripts/format.sh will format your code for you. 
 
 Avoid stupid fucking c++ shitty meta programming templates whenever possible.
 
+#### Naming style
+// something or other
+Class members start with `m_` (maybe remove this)
+
 ### Documentation
 libtorrent-rasterbar:
 - [reference](http://libtorrent.org/reference.html) (comprehensive)
