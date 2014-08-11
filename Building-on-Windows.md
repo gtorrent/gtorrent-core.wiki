@@ -60,9 +60,9 @@ make install
 This should install most of the openSSL files to the right places. However, you may need to copy "libeay32.dll" and "ssleay32.dll" to both "/mingw64/bin" and "/mingw64/lib".
 
 ### Installing libtorrent
-Libtorrent is the library that gTorrent uses to download torrents. Download the 1.0 release (http://sourceforge.net/projects/libtorrent/files/latest/download?source=files) and extract it. This guide assumes that it is extracted to ~/libtorrent-1.0/
+Libtorrent is the library that gTorrent uses to download torrents. Download the 1.0.1 release (http://sourceforge.net/projects/libtorrent/files/latest/download?source=files) and extract it. This guide assumes that it is extracted to ~/libtorrent-1.0.1/
 
-CD into ~/libtorrent-1.0/ and run the following commands:
+CD into ~/libtorrent-1.0.1/ and run the following commands:
 ```
 ./configure --prefix=/mingw64/ --enable-geoip=no --enable-tests=no --enable-debug=no --enable-shared=yes --enable-encryption --with-boost-system=mgw49-mt-1_55 # Note: the boost libraries all have a suffix appended to them based on the build system and options used. If you followed this guide, then the provided suffix should be sufficient. However, double check "/mingw64/lib" just to be sure
 ```
