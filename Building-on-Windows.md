@@ -13,7 +13,7 @@ Once you download the latest version of MSYS2, either extract or install it to t
 Once it is extracted, open up the C:\MSYS\ directory and run the file titled "mingw64_shell.bat". This should open up  a shell. Inside the shell, execute the following commands: 
 ```
 pacman -Syu
-pacman -S mingw-w64-x86_64-toolchain make mingw-w64-x86_64-pkgconf
+pacman -S mingw-w64-x86_64-toolchain mingw-w64-x86_64-pkgconf
 ```
 Follow the prompts and install the toolchain and make. Next are some more "optional" installs, but if you don't already have these set up in your environment, it is recommended that you install them now:
 ```
@@ -53,9 +53,9 @@ Extract the tarball to a convenient directory. This guide assumes it is extracte
 Cd into "~/openssl" and run the following commands:
 ```
 ./configure --prefix=/mingw64/ threads zlib-dynamic shared mingw64
-make depend -j$NUMBER_OF_PROCESSORS
-make -j$NUMBER_OF_PROCESSORS
-make install 
+mingw32-make depend -j$NUMBER_OF_PROCESSORS
+mingw32-make -j$NUMBER_OF_PROCESSORS
+mingw32-make install 
 ``` 
 This should install most of the openSSL files to the right places. However, you may need to copy "libeay32.dll" and "ssleay32.dll" to both "/mingw64/bin" and "/mingw64/lib".
 
@@ -86,6 +86,6 @@ cd ~/gTorrent
 This will clone the repository to ~/gTorrent. CD into that directory and make a folder called "build". CD into the "build" directory and run the following:
 ```
 cmake -G "MSYS Makefiles" ..
-make -j$NUMBER_OF_PROCESSORS
+mingw32-make -j$NUMBER_OF_PROCESSORS
 ```
 If this works, you should be able to run ./gtorrent.exe from the command line! Congratulations, gTorrent is built and you are ready to contribute. **NOTE**: There is currently an issue running gTorrent from MSYS. In order to run it from outside of MSYS, you have either two choices: add /mingw64/bin to your Windows PATH variable, or you can copy each of the required DLLs from /mingw64/bin to your gtorrent/Build folder.
