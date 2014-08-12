@@ -46,7 +46,6 @@ cd back into "~/boost", and then into "tools/build/v2". In this directory, issue
 This will install the "bjam" and "b2" executables and make them available from the command line. 
 
 ### Installing OpenSSL
-**NOTE: THIS MAY NOT BE NECESSARY ANYMORE. MSYS2 UPDATED OPENSSL, AND I NO LONGER HAD TO DO THIS STEP**
 Astute readers may have noticed that while installing mingw-w64-x86_64-toolchain, we installed a package for openssl. However, that package does not provide "ssleay32.dll" or "libeay32.dll", which libtorrent needs to be linked against, so we need to build openssl from source. To do this, download and extract the latest openssl package from here: https://www.openssl.org/source/ (the one next to [LATEST])
 
 Extract the tarball to a convenient directory. This guide assumes it is extracted to "~/openssl".
