@@ -13,7 +13,7 @@ Once you download the latest version of MSYS2, either extract or install it to t
 Once it is extracted, open up the C:\MSYS\ directory and run the file titled "mingw64_shell.bat". This should open up  a shell. Inside the shell, execute the following commands: 
 ```
 pacman -Syu
-pacman -S mingw-w64-x86_64-toolchain mingw-w64-x86_64-pkgconf
+pacman -S mingw-w64-x86_64-toolchain mingw-w64-x86_64-pkgconf make
 ```
 Follow the prompts and install the toolchain and make. Next are some more "optional" installs, but if you don't already have these set up in your environment, it is recommended that you install them now:
 ```
